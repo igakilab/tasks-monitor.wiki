@@ -30,7 +30,7 @@ C: --|-- pleiades4.6 --|-- java
 
 リポジトリからクローンしてきたeclipseプロジェクトをeclipseへインポートする手順を示します。
 
-(1) eclipseを起動する。
+(1) eclipseを起動する。(c:\pleiades4.6\eclipseフォルダに入っているeclipse.exeを起動する)
 
 (2) 「ファイル」->「インポート」を選択する。
 
