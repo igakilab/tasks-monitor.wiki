@@ -7,8 +7,9 @@ nasubichanやRaspberryPiにSSH接続を使ってログインすることがで�
 
 (3)RLoginが起動し、ServerSelectウインドウが表示されたら、そのウインドウの「新規」ボタンをクリックします。
 
-(4)igakilabのgoogledriveに保存されているQNAP管理のドキュメントを見ながら、下記の図を参考に必要項目を入力します。
-[QNAP管理(googledrive)](https://docs.google.com/document/d/1SLhQpF0OsZLHtq6qwB2DQSI-xUhbwaUVkWAqmqKNHyI/edit)
+(4)以下のダイアログに必要情報を入力し、設定を保存します。
+
+nasubichanのIPアドレスや、sshポートなどは、google driveの「igakilab2016」にある、「QNAP管理」のドキュメントが参考になります。
 
 1. 「エントリー/コメント」欄にわかりやすい名前を書きます。
 1. 「プロトコル」で「ssh」を選択します。
