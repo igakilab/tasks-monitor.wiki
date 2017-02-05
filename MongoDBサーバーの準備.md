@@ -1,6 +1,6 @@
 nasubichanのdocker上にMongoDBの動作するコンテナをつくることでサーバーを用意します。その手順を以下に示します。すでにあるMongoDBサーバーを利用する場合はこの手順を省略できます。
 
-(1) 付録のRLoginによるログイン方法を参照しながら、nasubichanにログインします。
+(1) [RLoginによるログイン方法](RLoginによるログイン方法)を参照しながら、nasubichanにログインします。
 
 (2) /share/shared/dockerに移動します。
 
